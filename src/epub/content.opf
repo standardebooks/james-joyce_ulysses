@@ -32,33 +32,33 @@
 		<dc:title id="title">Ulysses</dc:title>
 		<meta property="file-as" refines="#title">Ulysses</meta>
 		<dc:subject id="subject-1">City and town life--Fiction</dc:subject>
-		<dc:subject id="subject-2">Psychological fiction</dc:subject>
-		<dc:subject id="subject-3">Domestic fiction</dc:subject>
-		<dc:subject id="subject-4">Married people--Fiction</dc:subject>
-		<dc:subject id="subject-5">Male friendship--Fiction</dc:subject>
-		<dc:subject id="subject-6">Dublin (Ireland)--Fiction</dc:subject>
-		<dc:subject id="subject-7">Epic literature</dc:subject>
-		<dc:subject id="subject-8">Artists--Fiction</dc:subject>
-		<dc:subject id="subject-9">Jewish men--Fiction</dc:subject>
-		<dc:subject id="subject-10">Alienation (Social psychology)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008100115</meta>
+		<dc:subject id="subject-2">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85108438</meta>
+		<dc:subject id="subject-3">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh86004353</meta>
+		<dc:subject id="subject-4">Married people--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008107177</meta>
+		<dc:subject id="subject-5">Male friendship--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008107166</meta>
+		<dc:subject id="subject-6">Dublin (Ireland)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008102451</meta>
+		<dc:subject id="subject-7">Epic literature</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh85044272</meta>
+		<dc:subject id="subject-8">Artists--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2007100472</meta>
+		<dc:subject id="subject-9">Jewish men--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008106076</meta>
+		<dc:subject id="subject-10">Alienation (Social psychology)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2007100744</meta>
 		<meta property="schema:genre">Fiction</meta>
